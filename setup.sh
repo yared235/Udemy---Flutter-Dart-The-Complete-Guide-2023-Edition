@@ -51,6 +51,7 @@ void main() {
 EOF
 
 git add .
+GIT_AUTHOR_DATE="2024-11-20T09:00:00" GIT_COMMITTER_DATE="2024-11-20T09:00:00" \
 git commit -m "feat: initialize project & learned running app & basic Dart functions"
 
 # -------------------------------
@@ -91,6 +92,7 @@ void main() {
 EOF
 
 git add .
+GIT_AUTHOR_DATE="2024-11-20T12:00:00" GIT_COMMITTER_DATE="2024-11-20T12:00:00" \
 git commit -m "feat: import packages, add StyledText widget, pass values"
 
 # -------------------------------
@@ -118,6 +120,7 @@ void main() {
 EOF
 
 git add .
+GIT_AUTHOR_DATE="2024-11-20T16:00:00" GIT_COMMITTER_DATE="2024-11-20T16:00:00" \
 git commit -m "feat: combine multiple widgets and build widget tree with const"
 
 # -------------------------------
@@ -179,6 +182,7 @@ void main() {
 EOF
 
 git add .
+GIT_AUTHOR_DATE="2024-11-21T09:30:00" GIT_COMMITTER_DATE="2024-11-21T09:30:00" \
 git commit -m "feat: add DiceRoller with stateful widget and random number logic"
 
 # -------------------------------
@@ -241,6 +245,7 @@ class _DiceRollerState extends State<DiceRoller> {
 EOF
 
 git add .
+GIT_AUTHOR_DATE="2024-11-21T13:00:00" GIT_COMMITTER_DATE="2024-11-21T13:00:00" \
 git commit -m "feat: add dice images, update DiceRoller to show images instead of text"
 
 # -------------------------------
@@ -290,4 +295,5 @@ void main() {
 EOF
 
 git add .
+GIT_AUTHOR_DATE="2024-11-21T18:00:00" GIT_COMMITTER_DATE="2024-11-21T18:00:00" \
 git commit -m "chore: add gradient background container, refactor code structure, polish UI"
