@@ -11,11 +11,11 @@ class DiceRoller extends StatefulWidget {
 }
 
 class _DiceRollerState extends State<DiceRoller> {
-  var current = 1;
+  var activeDiceImage = 2;
 
   void rollDice() {
     setState(() {
-      current = randomizer.nextInt(6) + 1;
+      activeDiceImage = randomizer.nextInt(6) + 1;
     });
   }
 
@@ -24,7 +24,10 @@ class _DiceRollerState extends State<DiceRoller> {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Text("Dice: $current", style: const TextStyle(fontSize: 32)),
+        Image.asset(
+          'assets/images/dice-$activeDiceImage.png',
+          width: 200,
+        ),
         TextButton(
           onPressed: rollDice,
           child: const StyledText("Roll Dice"),
