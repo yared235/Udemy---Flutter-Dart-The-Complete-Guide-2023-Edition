@@ -5,8 +5,12 @@ void main() {
   runApp(
     const MaterialApp(
       home: Scaffold(
-        body: Center(
-          child: StyledText("Roll Dice App"),
+        body: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            StyledText("Welcome to Dice Roller"),
+            Text("Tap the button to roll")
+          ],
         ),
       ),
     ),
