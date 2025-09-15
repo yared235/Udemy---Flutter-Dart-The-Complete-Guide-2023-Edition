@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
+import 'styled_text.dart';
 
 void main() {
   runApp(
     const MaterialApp(
       home: Scaffold(
         body: Center(
-          child: Text("Hello Flutter!"),
+          child: StyledText("Roll Dice App"),
         ),
       ),
     ),
